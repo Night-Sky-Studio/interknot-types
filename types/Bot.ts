@@ -19,6 +19,5 @@ export interface BelleMessage {
     CreatedAt: Date
     Author: BelleUser
     Content: string
-    CleanContent: string
     Attachments: BelleAttachment[]
 }
